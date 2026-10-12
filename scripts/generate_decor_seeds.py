@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SUMMARY_PATH = ROOT / "tmp" / "excel_package_summary.json"
 OUT_DIR = ROOT / "strapi" / "src" / "seed" / "generated"
